@@ -1,0 +1,56 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        background: "var(--background)",
+        foreground: "var(--foreground)",
+        card: "var(--card)",
+        "card-foreground": "var(--card-foreground)",
+        border: "var(--border)",
+        muted: "var(--muted)",
+        "muted-foreground": "var(--muted-foreground)",
+        primary: "var(--primary)",
+        "primary-foreground": "var(--primary-foreground)",
+        secondary: "var(--secondary)",
+        "secondary-foreground": "var(--secondary-foreground)",
+        accent: "var(--accent)",
+        "accent-foreground": "var(--accent-foreground)",
+        destructive: "var(--destructive)",
+        "destructive-foreground": "var(--destructive-foreground)",
+        safe: {
+          bg: "#0A0B0D",
+          panel: "#161719",
+          surface: "#121316",
+          elevated: "#1E2024",
+          text: "#F5F3EE",
+          muted: "#A4A6AD",
+          crimson: "#E50914",
+          "crimson-hover": "#F21E28",
+          "crimson-soft": "rgba(229, 9, 20, 0.14)",
+          border: "rgba(245, 243, 238, 0.10)",
+          "border-strong": "rgba(245, 243, 238, 0.18)",
+        },
+      },
+      fontFamily: {
+        sans: [
+          "Inter",
+          "'Noto Sans Tamil'",
+          "system-ui",
+          "-apple-system",
+          "'Segoe UI'",
+          "sans-serif",
+        ],
+        serif: [
+          "'Space Grotesk'",
+          "Inter",
+          "'Noto Sans Tamil'",
+          "sans-serif",
+        ],
+        mono: ["'JetBrains Mono'", "ui-monospace", "SFMono-Regular", "monospace"],
+      },
+    },
+  },
+  plugins: [],
+};

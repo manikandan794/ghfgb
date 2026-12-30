@@ -1,0 +1,29 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+
+# Secrets, environment files & credentials (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*credentials*.json
+*.tunnel.json
+
+# Backups, databases, uploads & logs (NEVER commit)
+backups/
+*.db
+*.db-shm
+*.db-wal
+*.bak
+*.log
+uploads/
+*.tmp
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

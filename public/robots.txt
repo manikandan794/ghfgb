@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Disallow: /approvals
+Disallow: /approvals/
+Disallow: /audit
